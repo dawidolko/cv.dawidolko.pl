@@ -1,0 +1,167 @@
+/*
+ * Support block (GitHub Sponsors, Buy Coffee) and the "Install app" button
+ * under the CV sheet. It belongs to the web page only: print, the PDF and
+ * the embedded copy on the portfolio leave it out.
+ */
+.cv-footer {
+  display: flex;
+  justify-content: center;
+  max-width: 210mm;
+  margin: var(--sp-5) auto 0;
+  padding: var(--sp-5) var(--sp-4);
+  border-top: 1px solid var(--rule);
+}
+
+.sk-support {
+  --sk-fg: var(--ink);
+  --sk-muted: var(--ink-soft);
+  --sk-bg: var(--paper);
+  --sk-bg-hover: var(--accent-soft);
+  --sk-border: var(--rule);
+  --sk-accent: var(--accent);
+  --sk-radius: 6px;
+  align-items: center;
+  text-align: center;
+}
+
+.sk-support__actions {
+  width: 100%;
+}
+
+.cv-footer .sk-install {
+  justify-self: center;
+}
+
+@media (max-width: 400px) {
+  .cv-footer .sk-install {
+    justify-self: stretch;
+  }
+}
+
+@media print {
+  .cv-footer {
+    display: none !important;
+  }
+}
+
+.embed .cv-footer {
+  display: none !important;
+}
+
+.sk-support {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 448px;
+  font-family: inherit;
+}
+
+.sk-support__lead {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--sk-fg);
+}
+
+.sk-support__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 8px;
+}
+
+.sk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--sk-border);
+  border-radius: var(--sk-radius);
+  background: var(--sk-bg);
+  color: var(--sk-fg);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.sk-btn:hover {
+  border-color: var(--sk-accent);
+  background: var(--sk-bg-hover, var(--sk-bg));
+  color: var(--sk-fg);
+  text-decoration: none;
+}
+
+.sk-btn:focus-visible {
+  outline: 2px solid var(--sk-focus, var(--sk-accent));
+  outline-offset: 2px;
+}
+
+.sk-btn svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.sk-btn .sk-heart {
+  width: 14px;
+  height: 14px;
+  color: #db61a2;
+}
+
+.sk-install {
+  display: none;
+  justify-self: start;
+}
+
+html[data-pwa='prompt'] .sk-install,
+html[data-pwa='ios'] .sk-install {
+  display: inline-flex;
+}
+
+.sk-hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--sk-muted, var(--sk-fg));
+}
+
+.sk-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 400px) {
+  .sk-support__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .sk-install {
+    justify-self: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-btn {
+    transition: none;
+  }
+}
+
+.sk-support__actions .sk-install {
+  grid-column: 1 / -1;
+}
