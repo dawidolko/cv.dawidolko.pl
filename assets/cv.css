@@ -575,6 +575,21 @@ a:focus-visible {
   gap: var(--sp-4) var(--sp-6);
 }
 
+/*
+ * On screen the columns are narrower than on paper, so a project's dates and
+ * stack drop below its name instead of pushing the column past the sheet.
+ */
+@media screen {
+  .projects .entry-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects .entry-head {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+}
+
 @media (max-width: 700px) {
   .projects .entry-list {
     grid-template-columns: 1fr;
