@@ -1,0 +1,34 @@
+# Changelog
+
+What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
+
+## Unreleased
+
+## 1.0.0 (2026-12-07)
+
+First release of cv.dawidolko.pl: a bilingual one-page CV site with PDF downloads, a static API and an embeddable view.
+
+### Highlights
+- Bilingual one-page CV in Polish and English, with PDF versions that fit one A4 page.
+- The CV served as a static API, and an embed that other sites can show in a frame that fits its height.
+- Installable PWA with support links and a floating support button.
+- Accessibility panel, llms.txt and an Open Graph image.
+
+### Added
+- One-page CV site in Polish and English with a photo and a PDF button.
+- Static CV API and an embeddable view.
+- Web app manifest, service worker, install button, support links and the floating support button.
+- Accessibility panel, llms.txt, an Open Graph image and a favicon.
+
+### Changed
+- Title updated to Fullstack / AI Developer; experience, skills and projects brought up to date.
+- Colour portrait on the page and in both PDFs.
+- README describes the two optional scripts; code comments in English.
+
+### Fixed
+- Both CVs stay on one A4 page.
+- The PDF button is readable.
+
+**Live demo:** https://cv.dawidolko.pl
+
+**Full changelog:** https://github.com/dawidolko/cv.dawidolko.pl/commits/v1.0.0
