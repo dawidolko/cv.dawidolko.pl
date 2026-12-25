@@ -4,6 +4,15 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 1.1.0 (2026-12-25)
+
+Project dates, current facts and tidier details.
+
+- Projects carry their dates, and the PDF files are printed again.
+- The support button in the language bar has one border instead of two.
+- A plain title of the page.
+- The support button hides while the accessibility panel is open, so the two no longer stand on each other.
+
 ## 1.0.0 (2026-12-07)
 
 First release of cv.dawidolko.pl: a bilingual one-page CV site with PDF downloads, a static API and an embeddable view.
