@@ -517,8 +517,8 @@ a:focus-visible {
   .plain li { margin-bottom: var(--sp-1); }
   .plain span { font-size: 7.8pt; }
 
-  .projects { margin-top: var(--sp-3); }
-  .projects .entry-list { gap: var(--sp-2) var(--sp-5); }
+  .sheet .projects { margin-top: 0; }
+  .sheet .projects .entry-list { gap: 0 var(--sp-5); }
 
   .clause {
     margin-top: var(--sp-3);
@@ -592,7 +592,12 @@ a:focus-visible {
 
 @media (max-width: 700px) {
   .projects .entry-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects .when {
+    flex: 0 1 auto;
+    white-space: normal;
   }
 }
 

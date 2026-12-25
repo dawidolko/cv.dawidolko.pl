@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- Obwodnik and ReelCut join the selected projects, the Skribly facts are current and the PDF files are printed again.
+- Spacing of the printed project list follows the print rules, so eight projects fit on one A4 page.
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 
 ## 1.1.0 (2026-12-25)
