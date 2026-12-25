@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+
 ## 1.1.0 (2026-12-25)
 
 Project dates, current facts and tidier details.
