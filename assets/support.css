@@ -2,6 +2,8 @@
  * Support block (GitHub Sponsors, Buy Coffee) and the "Install app" button
  * under the CV sheet. It belongs to the web page only: print, the PDF and
  * the embedded copy on the portfolio leave it out.
+ * .langbar .support-link: Heart link in the language bar, pointing at the support block below the sheet.
+ * @media (max-width: 767px): On phones the page end clears the floating support and accessibility buttons.
  */
 .cv-footer {
   display: flex;
@@ -168,7 +170,6 @@ html[data-pwa='ios'] .sk-support .sk-install {
   }
 }
 
-/* Heart link in the language bar, pointing at the support block below the sheet. */
 .langbar .support-link {
   display: inline-flex;
   align-items: center;
@@ -205,7 +206,6 @@ html[data-pwa='ios'] .sk-support .sk-install {
   }
 }
 
-/* On phones the page end clears the floating support and accessibility buttons. */
 @media (max-width: 767px) {
   .cv-footer {
     padding-bottom: 136px;
