@@ -2,6 +2,14 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.3.1 (2026-12-27)
+
+Dates that agree with LinkedIn.
+
+- Jobs, studies and projects carry the same dates as the LinkedIn profile, on the pages and in every PDF and Word file.
+- The two school placements are named as what they were: electrical ones, at Huta Stalowa Wola and PGE Dystrybucja.
+- The postgraduate studies show the school and the dates.
+
 ## 1.3.0 (2026-12-26)
 
 A plain version for application forms, stronger projects and the current studies.

@@ -19,9 +19,10 @@
     ],
     "experience": [
       { "role": "AI Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "09.2026 - obecnie", "points": ["Rozwijam funkcje oparte o modele językowe w aplikacjach webowych.", "Integruję API dostawców modeli i projektuję prompty.", "Oceniam jakość i koszt odpowiedzi modeli."] },
-      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "03.2025 - 08.2026", "points": ["Tworzyłem interfejsy aplikacji webowych w Vue, TypeScript, JavaScript, HTML i CSS, w pracy zespołowej.", "Implementowałem i testowałem widoki responsywne, z naciskiem na wydajność i zgodność między przeglądarkami."] },
-      { "role": "Programista PHP / Laravel (praktyki studenckie)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 02.2025", "points": ["Implementowałem i testowałem funkcje po stronie serwera w aplikacjach Laravel.", "Rozwijałem istniejące systemy produkcyjne."] },
-      { "role": "Praktyki szkolne: strona firmowa, treści i SEO", "company": "HSW Huta Stalowa Wola (03.2021 - 04.2021), PGE Polska Grupa Energetyczna (07.2019 - 08.2019)", "dates": "", "points": [] }
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "03.2025 - 09.2026", "points": ["Tworzyłem interfejsy aplikacji webowych w Vue, TypeScript, JavaScript, HTML i CSS, w pracy zespołowej.", "Implementowałem i testowałem widoki responsywne, z naciskiem na wydajność i zgodność między przeglądarkami."] },
+      { "role": "Programista PHP / Laravel (praktyki studenckie)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 03.2025", "points": ["Implementowałem i testowałem funkcje po stronie serwera w aplikacjach Laravel.", "Rozwijałem istniejące systemy produkcyjne."] },
+      { "role": "Asystent inżyniera ds. elektrycznych (praktyka szkolna)", "company": "Huta Stalowa Wola S.A.", "dates": "03.2021 - 04.2021", "points": [] },
+      { "role": "Asystent technika elektryka (staż zawodowy, 150 godzin)", "company": "PGE Dystrybucja S.A., Stalowa Wola", "dates": "06.2019 - 07.2019", "points": [] }
     ],
     "projects": [
       { "name": "SmartRecommender", "url": "https://project.dawidolko.pl", "dates": "12.2024 - 02.2026", "stack": "Python, Django, React, PostgreSQL, Docker, LLM, RAG", "text": "Platforma rekomendacji produktów z dziewięcioma metodami napisanymi od zera, warstwą LLM i środowiskiem do pomiarów. Podstawa pracy magisterskiej." },
@@ -29,14 +30,14 @@
       { "name": "Comment Moderator", "url": "https://github.com/dawidolko/CommentModerator-LLM-Python", "dates": "11.2026", "stack": "Python, Ollama, RAG, Gradio, Docker", "text": "Moderacja komentarzy przez lokalny model językowy: kategoria, decyzja i uzasadnienie, z odwołaniem do punktu regulaminu znalezionego przez RAG." },
       { "name": "Janta Meble", "url": "https://jantameble.pl", "dates": "12.2026 - obecnie", "stack": "Laravel, PHP, MySQL, Three.js, Tailwind CSS", "text": "Działająca strona stolarni z planerem mebli 3D i panelem, w którym właściciel sam zmienia treści i zdjęcia." },
       { "name": "MP Industries", "url": "https://mp-industries.pl", "dates": "06.2025 - obecnie", "stack": "Laravel, PHP, MySQL, Tailwind CSS, Docker, GitHub Actions", "text": "Działający serwis firmy z katalogiem maszyn i panelem administracyjnym. Odpowiadam też za wdrożenia i bezpieczeństwo." },
-      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 08.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demonstracyjna bankowość internetowa na księdze podwójnego zapisu: konta walutowe, przelewy i dziennik zdarzeń." },
-      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Dwujęzyczny przewodnik po składaniu komputerów z konfiguratorem, który sprawdza zgodność części i dobiera zasilacz." },
-      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Nauka domowej elektryki: plan instalacji mieszkania, symulacja obwodu i wirtualne pomiary. Łączy programowanie z wykształceniem elektryka." }
+      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demonstracyjna bankowość internetowa na księdze podwójnego zapisu: konta walutowe, przelewy i dziennik zdarzeń." },
+      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - obecnie", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Dwujęzyczny przewodnik po składaniu komputerów z konfiguratorem, który sprawdza zgodność części i dobiera zasilacz." },
+      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026 - obecnie", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Nauka domowej elektryki: plan instalacji mieszkania, symulacja obwodu i wirtualne pomiary. Łączy programowanie z wykształceniem elektryka." }
     ],
     "education": [
-      ["Informatyka, studia magisterskie", "Uniwersytet Rzeszowski", "2026 - obecnie, planowana obrona w 2027"],
-      ["Przygotowanie pedagogiczne, studia podyplomowe (3 semestry)", "ANSG", "w trakcie"],
-      ["Informatyka, studia inżynierskie", "Uniwersytet Rzeszowski", "2022 - 2026"],
+      ["Informatyka, studia magisterskie", "Uniwersytet Rzeszowski", "02.2026 - 07.2027 (planowane)"],
+      ["Przygotowanie pedagogiczne, studia podyplomowe", "Centrum Usług Dydaktycznych w Rzeszowie", "10.2026 - 03.2028 (planowane)"],
+      ["Informatyka, studia inżynierskie", "Uniwersytet Rzeszowski", "10.2022 - 02.2026"],
       ["Technik elektryk", "Technikum", "2018 - 2022"]
     ],
     "languages": ["Polski: ojczysty", "Angielski: B2, dokumentacja techniczna i korespondencja"],
@@ -62,9 +63,10 @@
     ],
     "experience": [
       { "role": "AI Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "09.2026 - present", "points": ["I develop features based on language models in web applications.", "I integrate model provider APIs and design prompts.", "I assess the quality and cost of model answers."] },
-      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "03.2025 - 08.2026", "points": ["Built web application interfaces in Vue, TypeScript, JavaScript, HTML and CSS as part of a team.", "Implemented and tested responsive views with a focus on performance and cross-browser behaviour."] },
-      { "role": "PHP / Laravel Developer (student placement)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 02.2025", "points": ["Implemented and tested server-side features in Laravel applications.", "Worked on existing production systems."] },
-      { "role": "School placements: company website, content and SEO", "company": "HSW Huta Stalowa Wola (03.2021 - 04.2021), PGE Polska Grupa Energetyczna (07.2019 - 08.2019)", "dates": "", "points": [] }
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "03.2025 - 09.2026", "points": ["Built web application interfaces in Vue, TypeScript, JavaScript, HTML and CSS as part of a team.", "Implemented and tested responsive views with a focus on performance and cross-browser behaviour."] },
+      { "role": "PHP / Laravel Developer (student placement)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 03.2025", "points": ["Implemented and tested server-side features in Laravel applications.", "Worked on existing production systems."] },
+      { "role": "Assistant to the Electrical Engineer (school placement)", "company": "Huta Stalowa Wola S.A.", "dates": "03.2021 - 04.2021", "points": [] },
+      { "role": "Assistant Electrical Technician (vocational traineeship, 150 hours)", "company": "PGE Dystrybucja S.A., Stalowa Wola", "dates": "06.2019 - 07.2019", "points": [] }
     ],
     "projects": [
       { "name": "SmartRecommender", "url": "https://project.dawidolko.pl", "dates": "12.2024 - 02.2026", "stack": "Python, Django, React, PostgreSQL, Docker, LLM, RAG", "text": "Product recommendation platform with nine methods written from scratch, an LLM layer and a benchmark harness. The basis of my master's thesis." },
@@ -72,14 +74,14 @@
       { "name": "Comment Moderator", "url": "https://github.com/dawidolko/CommentModerator-LLM-Python", "dates": "11.2026", "stack": "Python, Ollama, RAG, Gradio, Docker", "text": "Comment moderation with a local language model: a category, a decision and a reason that points to the forum rule found by RAG." },
       { "name": "Janta Meble", "url": "https://jantameble.pl/en", "dates": "12.2026 - present", "stack": "Laravel, PHP, MySQL, Three.js, Tailwind CSS", "text": "Live website of a carpentry workshop with a 3D furniture planner and a panel where the owner edits texts and photos." },
       { "name": "MP Industries", "url": "https://mp-industries.pl", "dates": "06.2025 - present", "stack": "Laravel, PHP, MySQL, Tailwind CSS, Docker, GitHub Actions", "text": "Live company website with a machine catalogue and an admin panel. I also look after deployment and security." },
-      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 08.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demo online banking on a double-entry ledger: currency accounts, transfers and an audit trail." },
-      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Bilingual PC building guide with a configurator that checks compatibility and sizes the power supply." },
-      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Learning site about home electrics: wiring plan of a flat, circuit simulation and virtual measurements. Joins programming with my training as an electrician." }
+      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demo online banking on a double-entry ledger: currency accounts, transfers and an audit trail." },
+      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - present", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Bilingual PC building guide with a configurator that checks compatibility and sizes the power supply." },
+      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026 - present", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Learning site about home electrics: wiring plan of a flat, circuit simulation and virtual measurements. Joins programming with my training as an electrician." }
     ],
     "education": [
-      ["MSc Computer Science", "University of Rzeszów", "2026 - present, defence planned in 2027"],
-      ["Postgraduate teacher training (3 semesters)", "ANSG", "in progress"],
-      ["BEng Computer Science", "University of Rzeszów", "2022 - 2026"],
+      ["MSc Computer Science", "University of Rzeszów", "02.2026 - 07.2027 (planned)"],
+      ["Postgraduate teacher training", "Centrum Usług Dydaktycznych, Rzeszów", "10.2026 - 03.2028 (planned)"],
+      ["BEng Computer Science", "University of Rzeszów", "10.2022 - 02.2026"],
       ["Electrical Technician", "Technical secondary school", "2018 - 2022"]
     ],
     "languages": ["Polish: native", "English: B2, technical documentation and correspondence"],
