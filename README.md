@@ -33,6 +33,15 @@ There is no build step — two HTML files and one stylesheet, served by GitHub P
 - **Accessible by construction**: one `<h1>` per page, a skip link, landmark elements, `:focus-visible` rings and contrast that clears WCAG 2.2 AA in both themes.
 - **Correct multilingual SEO**: each language has its own canonical URL, an `hreflang` pair and a `Person` JSON-LD block, so search engines index the right version for the right reader.
 
+## Plain version for recruitment systems
+
+`Dawid_Olko_CV_<PL|EN>_ATS.docx` and `.pdf` carry the CV as one column of plain text for application forms. Their text lives in `data/cv-ats.json`; after a change run:
+
+```bash
+python3.12 -m pip install python-docx
+CHROME="/path/to/chrome" python3.12 tools/ats.py
+```
+
 ## Regenerating the PDFs
 
 Serve the directory and print both pages to A4 with backgrounds enabled:
@@ -79,6 +88,8 @@ cv.dawidolko.pl/
 ├── Dawid_Olko_CV_PL.pdf    # printed from index.html
 ├── Dawid_Olko_CV_EN.pdf    # printed from en/index.html
 ├── api/                    # cv.json and the previews, written by tools/api.mjs
+├── data/cv-ats.json        # text of the plain version
+├── tools/ats.py            # writes the plain version as DOCX and PDF
 ├── tools/api.mjs           # writes api/ from the PDFs
 └── CNAME                   # the custom domain
 ```

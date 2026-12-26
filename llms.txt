@@ -8,6 +8,8 @@
 - [CV in English](https://cv.dawidolko.pl/en/): The same CV in English.
 - [PDF in Polish](https://cv.dawidolko.pl/Dawid_Olko_CV_PL.pdf): One A4 page for printing.
 - [PDF in English](https://cv.dawidolko.pl/Dawid_Olko_CV_EN.pdf): One A4 page for printing.
+- [Plain version in Polish](https://cv.dawidolko.pl/Dawid_Olko_CV_PL_ATS.pdf): One column for application forms, also as [DOCX](https://cv.dawidolko.pl/Dawid_Olko_CV_PL_ATS.docx).
+- [Plain version in English](https://cv.dawidolko.pl/Dawid_Olko_CV_EN_ATS.pdf): One column for application forms, also as [DOCX](https://cv.dawidolko.pl/Dawid_Olko_CV_EN_ATS.docx).
 
 ## Links
 

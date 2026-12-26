@@ -2,6 +2,15 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.3.0 (2026-12-26)
+
+A plain version for application forms, stronger projects and the current studies.
+
+- A plain CV in Word and PDF, in Polish and English: one column, usual headings and no pictures, so recruitment systems read it in the right order. The Word button stands beside the PDF button.
+- Janta Meble and Comment Moderator replace IT Help Desk and ReelCut in the selected projects.
+- The education section shows the postgraduate teacher training in progress.
+- The PDF files are printed again and still fit one A4 page.
+
 ## 1.2.0 (2026-12-26)
 
 Two more projects, current facts and freshly printed PDF files.

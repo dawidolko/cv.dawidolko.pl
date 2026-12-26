@@ -486,6 +486,7 @@ a:focus-visible {
   .chips li { font-size: 7.4pt; padding: 0 4px; }
   .plain li { margin-bottom: var(--sp-1); }
   .plain span { font-size: 7.8pt; }
+  .plain br { display: none; }
 
   .sheet .projects { margin-top: 0; }
   .sheet .projects .entry-list { gap: 0 var(--sp-5); }

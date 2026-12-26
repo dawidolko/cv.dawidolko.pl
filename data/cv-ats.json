@@ -1,0 +1,88 @@
+{
+  "pl": {
+    "file": "Dawid_Olko_CV_PL_ATS",
+    "name": "Dawid Olko",
+    "title": "Fullstack / AI Developer",
+    "contact": ["contact@dawidolko.pl", "Rzeszów, Polska", "praca zdalna lub hybrydowa"],
+    "links": ["https://dawidolko.pl", "https://www.linkedin.com/in/dawidolko", "https://github.com/dawidolko"],
+    "headings": { "summary": "Podsumowanie", "skills": "Umiejętności", "experience": "Doświadczenie zawodowe", "projects": "Projekty", "education": "Wykształcenie", "languages": "Języki" },
+    "stack": "Technologie",
+    "summary": "Programista aplikacji webowych. W Ideo Software zaczynałem w styczniu 2025 od praktyk w PHP i Laravel, od marca 2025 tworzyłem frontend w Vue i TypeScript, a od września 2026 rozwijam funkcje oparte o modele językowe (LLM). Własne aplikacje buduję w Laravel, Next.js, Vue i Django, a potem sam wdrażam je na serwer Linux przez Docker i nginx. Kończę studia magisterskie z informatyki. Praca magisterska porównuje otwarte modele LLM z klasycznymi metodami rekomendacji.",
+    "skills": [
+      ["Języki programowania", "JavaScript, TypeScript, PHP, Python, SQL, HTML5, CSS3"],
+      ["Frontend", "Vue.js, React, Next.js, Nuxt, Tailwind CSS, SASS, RWD"],
+      ["Backend", "Laravel, Django, Node.js, REST API"],
+      ["Sztuczna inteligencja", "modele językowe (LLM), prompt engineering, RAG, embeddingi, Ollama, integracja z API dostawców modeli"],
+      ["Bazy danych", "PostgreSQL, MySQL"],
+      ["Wdrożenia", "Docker, GitHub Actions, CI/CD, nginx, Linux, Git"],
+      ["Jakość", "testy automatyczne, code review, dostępność WCAG 2.2 AA, SEO, wydajność stron"]
+    ],
+    "experience": [
+      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "09.2026 - obecnie", "points": ["Rozwijam funkcje oparte o modele językowe w aplikacjach webowych.", "Integruję API dostawców modeli i projektuję prompty.", "Oceniam jakość i koszt odpowiedzi modeli."] },
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "03.2025 - 08.2026", "points": ["Tworzyłem interfejsy aplikacji webowych w Vue, TypeScript, JavaScript, HTML i CSS, w pracy zespołowej.", "Implementowałem i testowałem widoki responsywne, z naciskiem na wydajność i zgodność między przeglądarkami."] },
+      { "role": "Programista PHP / Laravel (praktyki studenckie)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 02.2025", "points": ["Implementowałem i testowałem funkcje po stronie serwera w aplikacjach Laravel.", "Rozwijałem istniejące systemy produkcyjne."] },
+      { "role": "Praktyki szkolne: strona firmowa, treści i SEO", "company": "HSW Huta Stalowa Wola (03.2021 - 04.2021), PGE Polska Grupa Energetyczna (07.2019 - 08.2019)", "dates": "", "points": [] }
+    ],
+    "projects": [
+      { "name": "SmartRecommender", "url": "https://project.dawidolko.pl", "dates": "12.2024 - 02.2026", "stack": "Python, Django, React, PostgreSQL, Docker, LLM, RAG", "text": "Platforma rekomendacji produktów z dziewięcioma metodami napisanymi od zera, warstwą LLM i środowiskiem do pomiarów. Podstawa pracy magisterskiej." },
+      { "name": "Skribly", "url": "https://skribly.pl", "dates": "10.2026 - obecnie", "stack": "TypeScript, Node.js, Electron, Next.js, PostgreSQL", "text": "Współtworzę niekomercyjny zestaw narzędzi dla programistów pracujących z agentami AI. Aplikacja desktopowa Skribly Agent i pakiet agent-skills są otwartoźródłowe." },
+      { "name": "Comment Moderator", "url": "https://github.com/dawidolko/CommentModerator-LLM-Python", "dates": "11.2026", "stack": "Python, Ollama, RAG, Gradio, Docker", "text": "Moderacja komentarzy przez lokalny model językowy: kategoria, decyzja i uzasadnienie, z odwołaniem do punktu regulaminu znalezionego przez RAG." },
+      { "name": "Janta Meble", "url": "https://jantameble.pl", "dates": "12.2026 - obecnie", "stack": "Laravel, PHP, MySQL, Three.js, Tailwind CSS", "text": "Działająca strona stolarni z planerem mebli 3D i panelem, w którym właściciel sam zmienia treści i zdjęcia." },
+      { "name": "MP Industries", "url": "https://mp-industries.pl", "dates": "06.2025 - obecnie", "stack": "Laravel, PHP, MySQL, Tailwind CSS, Docker, GitHub Actions", "text": "Działający serwis firmy z katalogiem maszyn i panelem administracyjnym. Odpowiadam też za wdrożenia i bezpieczeństwo." },
+      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 08.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demonstracyjna bankowość internetowa na księdze podwójnego zapisu: konta walutowe, przelewy i dziennik zdarzeń." },
+      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Dwujęzyczny przewodnik po składaniu komputerów z konfiguratorem, który sprawdza zgodność części i dobiera zasilacz." },
+      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Nauka domowej elektryki: plan instalacji mieszkania, symulacja obwodu i wirtualne pomiary. Łączy programowanie z wykształceniem elektryka." }
+    ],
+    "education": [
+      ["Informatyka, studia magisterskie", "Uniwersytet Rzeszowski", "2026 - obecnie, planowana obrona w 2027"],
+      ["Przygotowanie pedagogiczne, studia podyplomowe (3 semestry)", "ANSG", "w trakcie"],
+      ["Informatyka, studia inżynierskie", "Uniwersytet Rzeszowski", "2022 - 2026"],
+      ["Technik elektryk", "Technikum", "2018 - 2022"]
+    ],
+    "languages": ["Polski: ojczysty", "Angielski: B2, dokumentacja techniczna i korespondencja"],
+    "clause": "Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w tym dokumencie na potrzeby procesu rekrutacji, zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)."
+  },
+  "en": {
+    "file": "Dawid_Olko_CV_EN_ATS",
+    "name": "Dawid Olko",
+    "title": "Fullstack / AI Developer",
+    "contact": ["contact@dawidolko.pl", "Rzeszów, Poland", "remote or hybrid"],
+    "links": ["https://dawidolko.pl", "https://www.linkedin.com/in/dawidolko", "https://github.com/dawidolko"],
+    "headings": { "summary": "Summary", "skills": "Skills", "experience": "Work Experience", "projects": "Projects", "education": "Education", "languages": "Languages" },
+    "stack": "Technologies",
+    "summary": "Web application developer. At Ideo Software I started in January 2025 with a placement in PHP and Laravel, built front ends in Vue and TypeScript from March 2025, and since September 2026 I develop features based on large language models (LLM). I build my own applications in Laravel, Next.js, Vue and Django and deploy them myself to a Linux server with Docker and nginx. I am finishing an MSc in Computer Science. My thesis compares open-source LLMs with classical recommendation methods.",
+    "skills": [
+      ["Programming languages", "JavaScript, TypeScript, PHP, Python, SQL, HTML5, CSS3"],
+      ["Front end", "Vue.js, React, Next.js, Nuxt, Tailwind CSS, SASS, responsive design"],
+      ["Back end", "Laravel, Django, Node.js, REST API"],
+      ["Artificial intelligence", "large language models (LLM), prompt engineering, RAG, embeddings, Ollama, model provider API integration"],
+      ["Databases", "PostgreSQL, MySQL"],
+      ["Delivery", "Docker, GitHub Actions, CI/CD, nginx, Linux, Git"],
+      ["Quality", "automated testing, code review, WCAG 2.2 AA accessibility, SEO, web performance"]
+    ],
+    "experience": [
+      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "09.2026 - present", "points": ["I develop features based on language models in web applications.", "I integrate model provider APIs and design prompts.", "I assess the quality and cost of model answers."] },
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "03.2025 - 08.2026", "points": ["Built web application interfaces in Vue, TypeScript, JavaScript, HTML and CSS as part of a team.", "Implemented and tested responsive views with a focus on performance and cross-browser behaviour."] },
+      { "role": "PHP / Laravel Developer (student placement)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 02.2025", "points": ["Implemented and tested server-side features in Laravel applications.", "Worked on existing production systems."] },
+      { "role": "School placements: company website, content and SEO", "company": "HSW Huta Stalowa Wola (03.2021 - 04.2021), PGE Polska Grupa Energetyczna (07.2019 - 08.2019)", "dates": "", "points": [] }
+    ],
+    "projects": [
+      { "name": "SmartRecommender", "url": "https://project.dawidolko.pl", "dates": "12.2024 - 02.2026", "stack": "Python, Django, React, PostgreSQL, Docker, LLM, RAG", "text": "Product recommendation platform with nine methods written from scratch, an LLM layer and a benchmark harness. The basis of my master's thesis." },
+      { "name": "Skribly", "url": "https://skribly.pl", "dates": "10.2026 - present", "stack": "TypeScript, Node.js, Electron, Next.js, PostgreSQL", "text": "I co-create a non-commercial set of tools for developers who work with AI agents. The desktop app Skribly Agent and the agent-skills package are open source." },
+      { "name": "Comment Moderator", "url": "https://github.com/dawidolko/CommentModerator-LLM-Python", "dates": "11.2026", "stack": "Python, Ollama, RAG, Gradio, Docker", "text": "Comment moderation with a local language model: a category, a decision and a reason that points to the forum rule found by RAG." },
+      { "name": "Janta Meble", "url": "https://jantameble.pl/en", "dates": "12.2026 - present", "stack": "Laravel, PHP, MySQL, Three.js, Tailwind CSS", "text": "Live website of a carpentry workshop with a 3D furniture planner and a panel where the owner edits texts and photos." },
+      { "name": "MP Industries", "url": "https://mp-industries.pl", "dates": "06.2025 - present", "stack": "Laravel, PHP, MySQL, Tailwind CSS, Docker, GitHub Actions", "text": "Live company website with a machine catalogue and an admin panel. I also look after deployment and security." },
+      { "name": "NeoBank", "url": "https://neobank.dawidolko.pl", "dates": "07.2026 - 08.2026", "stack": "Nuxt, Vue, TypeScript, Prisma, PostgreSQL", "text": "Demo online banking on a double-entry ledger: currency accounts, transfers and an audit trail." },
+      { "name": "ZbudujKompa", "url": "https://zbudujkompa.dawidolko.pl", "dates": "07.2026 - 12.2026", "stack": "Next.js, React, TypeScript, Tailwind CSS", "text": "Bilingual PC building guide with a configurator that checks compatibility and sizes the power supply." },
+      { "name": "Obwodnik", "url": "https://obwodnik.dawidolko.pl", "dates": "12.2026", "stack": "Astro, Svelte, TypeScript, Three.js", "text": "Learning site about home electrics: wiring plan of a flat, circuit simulation and virtual measurements. Joins programming with my training as an electrician." }
+    ],
+    "education": [
+      ["MSc Computer Science", "University of Rzeszów", "2026 - present, defence planned in 2027"],
+      ["Postgraduate teacher training (3 semesters)", "ANSG", "in progress"],
+      ["BEng Computer Science", "University of Rzeszów", "2022 - 2026"],
+      ["Electrical Technician", "Technical secondary school", "2018 - 2022"]
+    ],
+    "languages": ["Polish: native", "English: B2, technical documentation and correspondence"],
+    "clause": "I consent to the processing of the personal data contained in this document for the purposes of the recruitment process, in accordance with Regulation (EU) 2016/679 of 27 April 2016 (GDPR)."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "Dawid Olko",
   "title": "Fullstack / AI Developer",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "previewSize": {
     "width": 1012,
     "height": 1433
@@ -15,7 +15,7 @@
         "1012": "https://cv.dawidolko.pl/api/preview/pl-1012.webp",
         "2024": "https://cv.dawidolko.pl/api/preview/pl-2024.webp"
       },
-      "sha256": "f462b3d4fffcbb5a331ff7b536ef99f591d00795b66148f1dd55e086c2297c57"
+      "sha256": "a19b0bc49fde12c68f287931d79a5f098706faad448dd8b502fa8b7f1ece6aa7"
     },
     "en": {
       "pdf": "https://cv.dawidolko.pl/Dawid_Olko_CV_EN.pdf",
@@ -25,7 +25,7 @@
         "1012": "https://cv.dawidolko.pl/api/preview/en-1012.webp",
         "2024": "https://cv.dawidolko.pl/api/preview/en-2024.webp"
       },
-      "sha256": "1741717672ccdc2379431fb670a80794c02e57f0d582eef1d6d20159af546360"
+      "sha256": "940cdf5c7d81bb1614f7e8b28f4f77eca019aaf72c5d254deb01ee5901ce61ab"
     }
   }
 }
