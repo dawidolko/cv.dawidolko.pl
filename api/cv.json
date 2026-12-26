@@ -15,7 +15,7 @@
         "1012": "https://cv.dawidolko.pl/api/preview/pl-1012.webp",
         "2024": "https://cv.dawidolko.pl/api/preview/pl-2024.webp"
       },
-      "sha256": "b66401d6f730b9d60ac0126e7ee8270a0209f55af29e48148a1124e92d74b24a"
+      "sha256": "d711ccb077620511540c4a63fd56126de2dea21a9d4f52ca2bcb7de6f6cb6378"
     },
     "en": {
       "pdf": "https://cv.dawidolko.pl/Dawid_Olko_CV_EN.pdf",
@@ -25,7 +25,7 @@
         "1012": "https://cv.dawidolko.pl/api/preview/en-1012.webp",
         "2024": "https://cv.dawidolko.pl/api/preview/en-2024.webp"
       },
-      "sha256": "bcb157a5d8e06940c8241b01259986e9e6c436b82a12af1695f8c52ec75f0a5e"
+      "sha256": "91129028d27e4a8aeae81baad14571c090dc72e47b9b0e5608600279e0c2d935"
     }
   }
 }

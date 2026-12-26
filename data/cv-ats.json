@@ -18,8 +18,8 @@
       ["Jakość", "testy automatyczne, code review, dostępność WCAG 2.2 AA, SEO, wydajność stron"]
     ],
     "experience": [
-      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "09.2026 - obecnie", "points": ["Rozwijam funkcje oparte o modele językowe w aplikacjach webowych.", "Integruję API dostawców modeli i projektuję prompty.", "Oceniam jakość i koszt odpowiedzi modeli."] },
-      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., umowa zlecenie", "dates": "03.2025 - 09.2026", "points": ["Tworzyłem interfejsy aplikacji webowych w Vue, TypeScript, JavaScript, HTML i CSS, w pracy zespołowej.", "Implementowałem i testowałem widoki responsywne, z naciskiem na wydajność i zgodność między przeglądarkami."] },
+      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., Rzeszów", "dates": "09.2026 - obecnie", "points": ["Rozwijam funkcje oparte o modele językowe w aplikacjach webowych.", "Integruję API dostawców modeli i projektuję prompty.", "Oceniam jakość i koszt odpowiedzi modeli."] },
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., Rzeszów", "dates": "03.2025 - 09.2026", "points": ["Tworzyłem interfejsy aplikacji webowych w Vue, TypeScript, JavaScript, HTML i CSS, w pracy zespołowej.", "Implementowałem i testowałem widoki responsywne, z naciskiem na wydajność i zgodność między przeglądarkami."] },
       { "role": "Programista PHP / Laravel (praktyki studenckie)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 03.2025", "points": ["Implementowałem i testowałem funkcje po stronie serwera w aplikacjach Laravel.", "Rozwijałem istniejące systemy produkcyjne."] },
       { "role": "Asystent inżyniera ds. elektrycznych (praktyka szkolna)", "company": "Huta Stalowa Wola S.A.", "dates": "03.2021 - 04.2021", "points": [] },
       { "role": "Asystent technika elektryka (staż zawodowy, 150 godzin)", "company": "PGE Dystrybucja S.A., Stalowa Wola", "dates": "06.2019 - 07.2019", "points": [] }
@@ -62,8 +62,8 @@
       ["Quality", "automated testing, code review, WCAG 2.2 AA accessibility, SEO, web performance"]
     ],
     "experience": [
-      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "09.2026 - present", "points": ["I develop features based on language models in web applications.", "I integrate model provider APIs and design prompts.", "I assess the quality and cost of model answers."] },
-      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., contract", "dates": "03.2025 - 09.2026", "points": ["Built web application interfaces in Vue, TypeScript, JavaScript, HTML and CSS as part of a team.", "Implemented and tested responsive views with a focus on performance and cross-browser behaviour."] },
+      { "role": "AI Developer", "company": "Ideo Software sp. z o.o., Rzeszów", "dates": "09.2026 - present", "points": ["I develop features based on language models in web applications.", "I integrate model provider APIs and design prompts.", "I assess the quality and cost of model answers."] },
+      { "role": "Front-End Developer", "company": "Ideo Software sp. z o.o., Rzeszów", "dates": "03.2025 - 09.2026", "points": ["Built web application interfaces in Vue, TypeScript, JavaScript, HTML and CSS as part of a team.", "Implemented and tested responsive views with a focus on performance and cross-browser behaviour."] },
       { "role": "PHP / Laravel Developer (student placement)", "company": "Ideo Software sp. z o.o.", "dates": "01.2025 - 03.2025", "points": ["Implemented and tested server-side features in Laravel applications.", "Worked on existing production systems."] },
       { "role": "Assistant to the Electrical Engineer (school placement)", "company": "Huta Stalowa Wola S.A.", "dates": "03.2021 - 04.2021", "points": [] },
       { "role": "Assistant Electrical Technician (vocational traineeship, 150 hours)", "company": "PGE Dystrybucja S.A., Stalowa Wola", "dates": "06.2019 - 07.2019", "points": [] }

@@ -2,6 +2,12 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 1.3.2 (2026-12-27)
+
+A shorter description of the current jobs.
+
+- The entries for the current jobs keep to the role, the place and the work itself, in the pages, the PDF and the Word files.
+
 ## 1.3.1 (2026-12-27)
 
 Dates that agree with LinkedIn.
