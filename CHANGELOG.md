@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 1.2.0 (2026-12-26)
+
+Two more projects, current facts and freshly printed PDF files.
 
 - Obwodnik and ReelCut join the selected projects, the Skribly facts are current and the PDF files are printed again.
 - Spacing of the printed project list follows the print rules, so eight projects fit on one A4 page.
